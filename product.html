@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Martona— Products</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <input type="checkbox" id="check">
+  <nav>
+    <div class="icon">TP-MART</div>
+    <ol>
+      <li><a href="index.html" class="home-links">Home</a></li>
+      <li><a href="product.html" class="home-links active">Products</a></li>
+      <li><a href="cart.html" class="home-links">Cart <span id="navCartCount" class="pill">0</span></a></li>
+    </ol>
+    <label for="check" class="bar">
+      <p id="bars">&#9776;</p> 
+      <p id="close">&#x2715;</p> 
+    </label>
+  </nav>
+  <main class="container">
+    <h2>Products</h2>
+    
+    <div class="filters">
+        <label for="mainCategoryFilter">
+            Category:
+            <select id="mainCategoryFilter">
+                <option value="All">All</option>
+                <option value="Gadgets">Gadgets</option>
+                <option value="Accessories">Accessories</option>
+                <option value="Clothes">Clothes</option>
+                <option value="Shoes">Shoes</option>
+            </select>
+        </label>
+        
+        <label for="subCategoryFilter" class="hidden">
+            Sub-category:
+            <select id="subCategoryFilter"></select>
+        </label>
+        
+        <label for="searchBox" class="search-box">
+            Search:
+            <input type="text" id="searchBox" placeholder="Search products..." />
+        </label>
+    </div>
+    
+    <section id="productGrid" class="grid"></section>
+  </main>
+  
+  <footer class="site-footer">
+    <small>© <span id="year"></span> Martona</small>
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+
+</body>
+</html>

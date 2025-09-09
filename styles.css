@@ -1,0 +1,386 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400&display=swap');
+:root {
+  --gap: 1rem;
+  --radius: 10px;
+  --border: 1px solid #e6e6e6;
+}
+
+* { box-sizing: border-box; 
+  margin: 0;
+  padding: 0}
+body {
+  
+  font-family: 'Poppins', sans-serif;
+  line-height: 1.5;
+  background: #fafafa;
+  color: #111;
+}
+
+nav{
+  display: flex;
+  width: 100%;
+  background: rgba(52, 128, 117, 0.958);
+  position: relative;
+  justify-content: space-between;
+  text-align: center;
+  padding: 13px 30px;
+}
+
+nav .icon{
+  font-size: 35px;
+  font-weight: 800;
+  color: white;
+  cursor: pointer;
+}
+
+nav ol{
+  display: flex;
+  list-style: none;
+  margin: auto 0;
+}
+
+nav ol li .home-links{
+  color: white;
+  font-size: 20px;
+  text-decoration: none;
+  text-transform: capitalize;
+  letter-spacing: 1px;
+  padding: 5px 10px;
+}
+
+nav ol li:hover .home-links{
+  background: white;
+  color: blue;
+}
+
+.search-box {
+  position: relative;
+  width: 350px;
+  display: flex;
+  align-items: center;
+  
+}
+
+.search-box input {
+  width: 100%;
+  padding-right: 40px; /* space for the icon */
+  height: 35px;
+  font-size: 15px;
+  box-sizing: border-box;
+  border-radius: 18px;
+  border: none;
+  outline: none;
+  box-sizing: border-box;
+}
+
+
+.search-box span {
+  position: absolute;
+  /*top: 35%;*/
+  right: 3px; /* distance from right edge */
+  /*transform: translateY(-50%);*/
+  height: 20px;
+  width: 20px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.search-box span img {
+  max-width: 100%;
+  max-height: 100%;
+  padding: auto;
+  margin: auto;
+  display: block;
+ 
+}
+
+
+/* This is the missing part */
+
+nav .bar{
+  position: relative;
+  margin: auto;
+  display: none;
+}
+
+nav .bar p{
+  position: absolute;
+  color: white;
+  font-size: 35px;
+}
+
+input[type="checkbox"]{
+  -webkit-appearance: none;
+  appearance: none;
+  display: none;
+}
+
+@media screen and (max-width: 1250px){
+  nav{
+    display: block;
+    padding: 0;
+  }
+
+  nav .icon{
+    display: inline-block;
+    padding: 15px 30px;
+  }
+
+.search-box {
+    display: flex; /* Enables Flexbox layout */
+    align-items: center; /* Vertically centers items */
+    position: relative; /* Essential for positioning the icon */
+    width: 90%; /* Makes the search box take up the full width of its container */
+    max-width: 500px; /* Optional: Sets a max-width for larger screens */
+    place-self: center;
+    margin-bottom: 10px;
+}
+
+.search-box input {
+    flex-grow: 1; /* Allows the input field to grow and fill the available space */
+    padding-right: 40px; /* Adds space for the icon so text doesn't go underneath it */
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    padding: 10px 15px;
+}
+
+.search-box span {
+    position: absolute; /* Positions the icon relative to the parent .search-box */
+    right: 10px; /* Aligns the icon to the right side of the container */
+    cursor: pointer;
+}
+
+.search-box span img {
+    height: 20px; /* Adjust the icon size as needed */
+    width: auto;
+}
+
+  nav ol{
+    display: flex;
+    flex-direction: column;
+    background: rgba(52, 128, 117, 0.958);
+    height: 0;
+    visibility: hidden;
+    transition: 0.3s;
+  }
+  nav ol li{
+    text-align: center;
+  }
+  nav ol li .home-links{
+    color: black;
+    font-size: 28px;
+    padding: 25px;
+    display: block;
+  }
+
+  nav .bar{
+    display: block;
+    position: absolute;
+    top: 20px;
+    right: 80px;
+    cursor: pointer;
+  }
+
+  nav .bar #close{
+    display: none;
+  }
+
+  #check:checked ~ nav .bar #close{
+    display: block;
+  }
+
+  #check:checked ~ nav .bar #bars{
+    display: none;
+  }
+
+  #check:checked ~ nav ol{
+    visibility: visible;
+    height: 300px;
+  }
+  }
+.container { max-width: 1000px; margin: 0 auto; padding: 1.25rem; }
+
+.site-header, .site-footer {
+  background: #fff;
+  border-bottom: var(--border);
+}
+.site-footer { border-top: var(--border); border-bottom: 0; }
+.site-header .logo { margin: 0; font-size: 1.25rem; }
+.site-header, .site-header nav { display: flex; align-items: center; gap: 1rem; }
+.site-header { padding: .8rem 1rem; justify-content: space-between; }
+nav a { text-decoration: none; color: #333; padding: .4rem .7rem; border-radius: 8px; }
+nav a.active, nav a:hover { background: #111; color: #fff; }
+.pill { background:#111; color:#fff; border-radius:999px; padding: .1rem .5rem; font-size:.8rem; }
+
+.grid { 
+  display: grid; 
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); 
+  grid-gap: 20px;
+  justify-content: center;
+  place-items: center;
+}
+
+.product {
+  position: relative;
+  transition: all .40s;
+  width: 100%;
+  max-width: 200px;
+  margin-top: 15px;
+  height: auto;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+.product .image{
+  width: auto;
+  height: 180px;
+  background-color: rgb(246, 246, 246);
+  text-align: center;
+}
+
+.product img{
+  width: auto;
+  height: 90%;
+  margin-top: 10px;
+  transition: all .40s;
+}
+
+.product img:hover{
+  transform: scale(0.9);
+}
+
+.product-text{
+  height: 120px;
+  margin-top: 0px;
+  padding-top: 2px;
+  text-align: center;
+  border-top: 1px solid rgb(139, 203, 147);
+  margin-bottom: 7px;
+  line-height: 18px;
+}
+
+.product-text h3{
+  margin-bottom: -15px;
+  margin-top: 5px;
+  text-align: center;
+}
+
+.product-text button{
+  color: white;
+  border: none;
+  font-size: 17px;
+  font-weight: 500;
+  font-family: sans-serif;
+  padding: 7px 5px 5px 7px;
+  background-color: rgb(52, 128, 116);
+}
+
+.product-text p{
+  font-size: 17px;
+  font-weight: 600;
+  font-family: unset;
+  margin: 5px;
+}
+
+.product-text span{
+  font-size: 15px;
+  margin-top: -10px;
+  font-weight: 600;
+}
+
+.muted { color: #666; }
+.hidden { display: none; }
+
+.btn {
+  display: inline-block;
+  padding: .55rem .8rem;
+  border: 0;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #eee;
+}
+
+.btn.round { border-radius: 999px; padding: .25rem .6rem; }
+.btn:disabled { opacity: .6; cursor:not-allowed; }
+.btn.primary { background: #111; color: #fff; }
+
+.cart-table { width: 100%; border-collapse: collapse; }
+.cart-table th, .cart-table td { padding: .6rem; border-bottom: var(--border); }
+.cart-table th { background: #f8f8f8; }
+.right { text-align: right; }
+.center { text-align: center; }
+
+.form { display: grid; gap: .8rem; }
+label { display: grid; gap: .3rem; }
+input, textarea {
+  padding: .6rem .7rem; border-radius: 8px; border: var(--border);
+  background: #fff; width: 100%;
+}
+textarea { min-height: 90px; resize: vertical; }
+.error { color: #b00020; font-size: .85rem; min-height: 1.1rem; }
+.success { margin-top: 1rem; padding: .9rem; border-radius: 8px; background: #e6ffed; border: 1px solid #b7f5c7; }
+
+/* Filters container */
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  align-items: flex-end; /* Aligns filters and search box at the bottom */
+  justify-content: center;
+}
+
+/* Dropdown and input */
+.filters select,
+.filters input {
+  padding: 0.6rem 0.8rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  transition: 0.2s ease;
+  min-width: 180px;
+}
+
+/* On focus */
+.filters select:focus,
+.filters input:focus {
+  border-color: #0077ff;
+  box-shadow: 0 0 0 2px rgba(0, 119, 255, 0.2);
+}
+
+/* Label styling */
+.filters label {
+  font-size: 0.9rem;
+  color: #444;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+/* Make search box grow wider */
+.filters .search-box {
+  flex: 1;
+  min-width: 220px;
+}
+
+.section-title{
+  background-color: rgb(14, 131, 119);
+  height: auto;
+  text-align: center;
+  padding-top: 5px;
+  color: white;
+}
+
+.section-title .design{
+  background-color: rgb(224, 226, 225);
+  width: 40%;
+  height: 3px;
+  margin-top: 7px;
+  place-self: center center;
+}
+
+.section{
+  margin-top:45px;
+}

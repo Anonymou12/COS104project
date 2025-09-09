@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Home</title>
+  <link rel="stylesheet" href="styles.css" />
+  
+</head>
+<body>
+    
+    <section id="productGrid" class="grid"></section>
+  </main>
+  <input type="checkbox" id="check">
+  <nav>
+    <div class="icon">Design <b style="color: red;">P</b>ro</div>
+    <label for="searchBox" class="search-box">
+      <input type="text" placeholder="Search Products..." id="searchBox">
+      <span><img src="search.png" alt=""></span>
+    </label>
+    <ol>
+      <li><a href="index.html" class="home-links active">Home</a></li>
+      <li><a href="product.html" class="home-links">Products</a></li>
+      <li><a href="cart.html" class="home-links">Cart<span id="navCartCount" class="pill">0</span></a></li>
+    </ol>
+    <label for="check" class="bar">
+      <p id="bars">&#9776;</p> 
+      <p id="close">&#x2715;</p> 
+    </label>
+  </nav>
+  
+  <div class="container">
+    <div class="trending-products">
+      <div class="section">
+        <h4 class="section-title">Trending Gadgets <br><p class="design"></p></h4>
+        <div id="gadgetsGrid" class="grid"></div>
+      </div>
+      
+      <div class="section">
+        <h4 class="section-title">Trending Clothes <br><p class="design"></p></h4>
+        <div id="clothesGrid" class="grid"></div>
+      </div>
+    
+      <div class="section">
+        <h4 class="section-title">Trending Shoes <br><p class="design"></p></h4>
+        <div id="shoesGrid" class="grid"></div>
+      </div>
+
+      <div class="section">
+        <h4 class="section-title">Trending Accessories <br><p class="design"></p></h4>
+        <div id="accessoriesGrid" class="grid"></div>
+      </div>
+    </div>
+  </div>
+
+  <script type ="module" src ="js/script.js"></script>
+</body>
+</html>
